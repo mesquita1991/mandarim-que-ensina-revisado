@@ -1,0 +1,47 @@
+[
+  {
+    "path": ".nojekyll",
+    "bytes": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "path": "como-usar.md",
+    "bytes": 1335,
+    "sha256": "0CECE00F553FC6F67607D989CB39784F21625585378E98BFA23000B4978D5D66"
+  },
+  {
+    "path": "curso-interativo.html",
+    "bytes": 3583685,
+    "sha256": "CE754B007743F7C8D2F02AD47A8FCE1F5B5673B375B4C1028B4E624A31309ABA"
+  },
+  {
+    "path": "curso-navegavel.pdf",
+    "bytes": 36731135,
+    "sha256": "311F0DCFDBEEA5D0291217E9EC881AB0C2754B7820D4A20330411F4AF1659C10"
+  },
+  {
+    "path": "index.html",
+    "bytes": 4548,
+    "sha256": "4D1DAED26D352B23586AE48C890E66026BC6B3EB2D742D40C2A9AFEA9DE0F239"
+  },
+  {
+    "path": "README.md",
+    "bytes": 776,
+    "sha256": "C775A7F1A36CCAA50E7B1AA02EC9256ECBE521E23FB1A22DC868B67DF092FCE7"
+  },
+  {
+    "path": "relatorio-de-revisao.md",
+    "bytes": 8381,
+    "sha256": "2E6551B9DB0BC23EED84A57AE55DFE13831DC546401B179A8A819330E6D8B445"
+  },
+  {
+    "path": "originais\\curso-interativo-original.html",
+    "bytes": 3215237,
+    "sha256": "EE59A175CF7BAA57E1B77C2DDCDBB5752D82085468D153EF2C3974048A67B282"
+  },
+  {
+    "path": "originais\\curso-navegavel-original.pdf",
+    "bytes": 20800126,
+    "sha256": "3C01E286CCE9005496CEC7F4A9948BE98457BD2D18FFDC2417FE0587AEB8DBC3"
+  }
+]
